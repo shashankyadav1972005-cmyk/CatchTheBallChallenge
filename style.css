@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #18245c, #050817 70%);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: #4cc9ff;
+    text-shadow: 0 0 15px #168cff;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.game-info div {
+    min-width: 150px;
+    padding: 15px 25px;
+    border: 1px solid #3c8cff;
+    border-radius: 15px;
+    background: rgba(10, 20, 55, 0.8);
+    box-shadow: 0 0 15px rgba(50, 150, 255, 0.3);
+    font-size: 18px;
+}
+
+.game-info span {
+    font-size: 25px;
+    font-weight: bold;
+    color: #62ff8a;
+}
+
+#gameArea {
+    width: 90%;
+    max-width: 1100px;
+    height: 500px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #4cc9ff;
+    border-radius: 25px;
+    background: rgba(3, 10, 35, 0.8);
+    box-shadow: 0 0 30px rgba(0, 170, 255, 0.25);
+}
+
+#ball {
+    width: 65px;
+    height: 65px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffffff, #35bfff 25%, #1769ff 70%);
+    box-shadow: 0 0 30px #25aaff;
+    cursor: pointer;
+    display: none;
+}
+
+#startBtn {
+    margin-top: 25px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #743cff, #246bff);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(70, 100, 255, 0.5);
+}
+
+#startBtn:hover {
+    transform: scale(1.05);
+}
